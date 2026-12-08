@@ -42,7 +42,7 @@ def main() -> None:
     if a.delim:
         opts += f", delim='{a.delim}'"
     path = a.csv.replace("'", "''")
-    con.execute(f"CREATE VIEW t AS SELECT * FROM read_csv('{path}', {opts})")
+    con.execute(f"CREATE TABLE t AS SELECT * FROM read_csv('{path}', {opts})")
 
     cols = [r[0] for r in con.execute("DESCRIBE t").fetchall()]
     n = con.execute("SELECT count(*) FROM t").fetchone()[0]
