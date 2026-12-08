@@ -6,9 +6,10 @@
 _Two or three sentences, written for a regional council road safety team. What decisions could this help with?_
 
 ## 2. Questions this answers
-1. _Where do serious crashes cluster?_
-2. _Who is most at risk?_
-3. _Which regions are improving or getting worse, once population is taken into account?_
+1. _Where do deaths and serious injuries concentrate, by region, council area, and urban or open road?_
+2. _Which conditions go with serious crashes (speed limit, light, weather, road surface)?_
+3. _Which vehicle types are involved?_
+4. _Which regions are improving once population is taken into account?_
 
 ## 3. Architecture
 _Insert the diagram from docs/architecture.md (CSV → Azure Storage → Snowflake → dbt → Power BI) and explain each step in one line._
