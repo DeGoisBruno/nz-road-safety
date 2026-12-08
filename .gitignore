@@ -1,0 +1,40 @@
+# Data: never commit the big raw files. Document where to download them instead (see docs/data-sources.md).
+data/raw/*
+!data/raw/.gitkeep
+*.csv.gz
+*.parquet
+*.duckdb
+
+# Secrets: NEVER commit any of these
+.env
+*.pem
+*.p8
+*.key
+profiles.yml
+**/profiles.yml
+.snowflake/
+azure/*.secret
+*secret*
+*credentials*
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+logs/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Power BI temp files (the .pbix itself is fine to commit if it is small)
+*.pbix.tmp
+.pbi/
