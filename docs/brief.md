@@ -7,9 +7,10 @@
 _What do they need to know, and why does it matter?_
 
 ## Questions (3 to 4, each answerable with the data)
-1.
-2.
-3.
+- Where do deaths and serious injuries concentrate, by region, council area, and urban or open road?
+- Which conditions go with serious crashes (speed limit, light, weather, road surface)?
+- Which vehicle types are involved?
+- Which regions are improving once population is taken into account?*
 
 ## Data
 - NZTA CAS open data (crash-level records)
